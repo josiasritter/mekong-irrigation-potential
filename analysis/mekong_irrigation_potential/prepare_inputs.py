@@ -17,6 +17,10 @@ unless --force); static, mask and calendar run for every grid unless --res is gi
     python -m analysis.mekong_irrigation_potential.prepare_inputs climate --source nasanex \
         --gcm GFDL-ESM4 --scenario historical
         one climate series; years from configs/study.yaml unless --years is given
+    python -m analysis.mekong_irrigation_potential.prepare_inputs climate --source nasanex --all \
+        [--gcm ACCESS-CM2 MPI-ESM1-2-HR]
+        every NEX series of the study (historical first, then futures), optionally
+        only for the given GCMs
 
 Run from the repository root. Every step writes a log to <data_root>/logs and a
 JSON record (settings + code provenance) next to its outputs.
@@ -452,6 +456,21 @@ def prepare_climate(study, source, gcm=None, scenario=None, years=None, force=Fa
                   "years": [start, end], "cell_resolution": res})
 
 
+def prepare_all_nex(study, gcms=None, force=False):
+    """Every NEX-GDDP-CMIP6 series of the study: historical for all GCMs first, then
+    the futures. Each series is skipped when complete, so this can be rerun."""
+    nex = study["climate_series"]["nasanex"]
+    gcms = gcms or list(nex["gcms"])
+    jobs = [(gcm, "historical", nex["historical"]) for gcm in gcms]
+    jobs += [(gcm, ssp, years) for gcm in gcms for ssp in nex["scenarios"]
+             for years in nex["periods"].values()]
+    for gcm, scenario, years in jobs:
+        try:
+            prepare_climate(study, "nasanex", gcm, scenario, years, force)
+        except Exception as error:      # one failing series must not stop the others
+            print(f"FAILED nasanex {gcm} {scenario} {years}: {error!r}", flush=True)
+
+
 # ---------------------------------------------------------------------------
 # Command line
 # ---------------------------------------------------------------------------
@@ -461,7 +480,8 @@ def main(argv=None):
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("step", choices=["static", "mask", "calendar", "climate"])
     parser.add_argument("--source", choices=["agera5", "nasanex"])
-    parser.add_argument("--gcm")
+    parser.add_argument("--gcm", nargs="+", help="GCM(s); several only with --all")
+    parser.add_argument("--all", action="store_true", help="All NEX series of the study (climate --source nasanex)")
     parser.add_argument("--scenario", choices=["historical", "ssp245", "ssp585"])
     parser.add_argument("--years", type=int, nargs=2, metavar=("START", "END"))
     parser.add_argument("--res", type=float, help="Only this grid (static, mask, calendar)")
@@ -469,8 +489,9 @@ def main(argv=None):
     args = parser.parse_args(argv)
 
     study = load_study()
+    gcm_label = "-".join(args.gcm) if args.gcm else ("all" if args.all else "obs")
     name = args.step if args.step != "climate" else \
-        f"climate_{args.source}_{args.gcm or 'obs'}_{args.scenario or 'obs'}"
+        f"climate_{args.source}_{gcm_label}_{args.scenario or ('all' if args.all else 'obs')}"
     with logged(study, name):
         if args.step in ("static", "mask", "calendar"):
             step = {"static": prepare_static, "mask": prepare_mask, "calendar": prepare_calendar}[args.step]
@@ -479,7 +500,15 @@ def main(argv=None):
         else:
             if args.source is None:
                 parser.error("climate needs --source")
-            prepare_climate(study, args.source, args.gcm, args.scenario, args.years, args.force)
+            if args.all:
+                if args.source != "nasanex":
+                    parser.error("--all is for --source nasanex")
+                prepare_all_nex(study, args.gcm, args.force)
+            else:
+                if args.gcm and len(args.gcm) > 1:
+                    parser.error("several --gcm only with --all")
+                prepare_climate(study, args.source, args.gcm[0] if args.gcm else None,
+                                args.scenario, args.years, args.force)
 
 
 if __name__ == "__main__":
