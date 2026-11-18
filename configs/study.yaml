@@ -1,0 +1,77 @@
+# Study-wide settings for the Mekong irrigation-potential case (docs/plan.md §1).
+# This is the single place where the data root is set; on Triton only
+# `data_root` changes.
+
+data_root: ~/data/mekong
+
+# Two model grids, each following the native resolution of its climate data
+# (decision 2026-11-19): AgERA5 runs on 0.1 deg, NEX-GDDP-CMIP6 on 0.25 deg.
+grids:
+  agera5: 0.1
+  nasanex: 0.25
+grid_dirs:                                   # data_root subfolder of each grid
+  0.1: .
+  0.25: res025
+
+# Layout under data_root/<grid_dirs[res]> (created by the pipeline scripts):
+#   static/                                   soil, SPAM, crop calendars (one preprocess working dir)
+#     template_grid.nc, rawdata/, processed/
+#   climate/<source>/<gcm>/<scenario>/        one preprocess working dir per climate series
+#     rawdata/  (resumable downloads)
+#     processed/<Var><start><end>.nc          naming required by geoaquacrop_simulate
+#   runs/<series>_<setup>/                    simulate output_dir per run
+# and data_root/logs/
+
+domain: inputs/mekong_jrc_outline.geojson     # EPSG:4326, relative to repo root
+
+crop_mask:
+  spam_year: 2020
+  variable: PaddyRice_rf_physical_area
+  min_area_fraction: 0.01                    # simulate cells where rainfed rice covers > 1 % of the cell
+
+workers: 4                                   # = performance cores on the Mac (M-series 4P+4E)
+
+climate_series:
+  agera5:
+    source: agera5
+    gcm: obs
+    scenario: obs
+    years: [1995, 2025]                      # reporting 1996-2025; 1995 = spin-up season (dropped)
+  nasanex:
+    gcms:                                    # member, native calendar (converted to standard in preprocessing)
+      ACCESS-CM2: r1i1p1f1                   # proleptic_gregorian
+      GFDL-ESM4: r1i1p1f1                    # noleap
+      MPI-ESM1-2-HR: r1i1p1f1                # proleptic_gregorian
+      MRI-ESM2-0: r1i1p1f1                   # proleptic_gregorian
+    historical: [1984, 2014]                 # reporting 1985-2014; first year = spin-up
+    scenarios: [ssp245, ssp585]
+    periods:                                 # simulated years incl. spin-up; reporting starts one year later
+      near: [2030, 2060]
+      far: [2070, 2100]
+
+# Irrigated setups: AquaCrop net irrigation requirement at 100 % TAW (stress-free
+# potential; decision 2026-11-17)
+irrigation_management: {irrigation_method: 4, NetIrrSMT: 100}
+
+setups:
+  RF_WS: {crop: PaddyRice1, irrigation: rainfed,   calendar: marc}
+  IR_WS: {crop: PaddyRice1, irrigation: irrigated, calendar: marc}
+  IR_DS: {crop: PaddyRice2, irrigation: irrigated, calendar: marc}
+
+# Crop calendar (docs/crop_calendar.md), static/processed/cropcalendar_<dry_season>:
+# PaddyRice1 = wet season, MARC group 1 (transplanting Jul-Oct);
+# PaddyRice2 = dry season:
+#   group3: MARC group 3 (transplanting Nov-Feb) everywhere (used)
+#   local:  group 3 where observed, else group 2 transplanted by the cutoff day,
+#           else the nearest such cell (explored, documented in the appendix)
+# Groups 1 and 3 are gap-filled and sequenced together by geoaquacrop_preprocess,
+# so the two seasons never overlap in a cell.
+# Adaptive planting is tested only if the validation of the MARC runs calls for it.
+calendar:
+  dry_season: group3
+  marc_groups: [1, 3]                 # MARC seasons produced and sequenced against each other
+  min_fallow_days: 7                  # minimum days between harvest and the next transplanting
+  group2_latest_transplant_doy: 120   # 'local' only: later group-2 crops grow mainly in the monsoon
+  search_buffer_deg: 3                # 'local' only: MARC cells around the basin used as fill sources
+calendar_test:
+  years: [2010, 2020]

@@ -1,0 +1,21 @@
+# Data lives outside git (see configs/study.yaml: data_root).
+# Only small tables in inputs/observed/ and the domain outline are tracked.
+rawdata/
+processed/
+runs/
+outputs/
+logs/
+*.nc
+*.nc4
+*.pkl
+*.tif
+*.tiff
+*.zip
+*.parquet
+
+# Python / OS
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.vscode/

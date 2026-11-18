@@ -1,0 +1,10 @@
+{
+	"folders": [
+		{ "path": "." },
+		{ "path": "../geoaquacrop_preprocess" },
+		{ "path": "../geoaquacrop_simulate" }
+	],
+	"settings": {
+		"python.defaultInterpreterPath": "~/miniconda3/envs/mekonggac/bin/python"
+	}
+}
