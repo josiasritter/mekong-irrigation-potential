@@ -1,0 +1,11 @@
+Rank,Province,Country,Rainfed rice area (kha),G_ws (t/ha),Y_ds (t/ha),G_tot (t/ha),Production gain (Mt),Share of basin gain (%),I_tot (mm),V_tot (km3),WP_exp (kg/m3),Area in class 1 (%),"Change in production gain, 2071–2100 SSP2-4.5 (%)","Change in production gain, 2071–2100 SSP5-8.5 (%)"
+1,Nakhon Ratchasima,Thailand,329,0.46,6.32,6.77,2.23,6.2,436,1.43,1.55,0,24,20
+2,Surin,Thailand,293,0.32,7.2,7.52,2.2,6.2,523,1.53,1.44,0,18,6
+3,Ubon Ratchathani,Thailand,330,0.11,6.46,6.57,2.17,6.1,473,1.56,1.39,0,26,19
+4,Buri Ram,Thailand,283,0.45,6.5,6.95,1.97,5.5,460,1.3,1.51,0,24,22
+5,Kâmpóng Thum,Cambodia,229,0.23,7.01,7.24,1.66,4.6,405,0.93,1.79,2,30,31
+6,Bântéay Méanchey,Cambodia,238,0.59,6.33,6.92,1.64,4.6,361,0.86,1.92,0,30,29
+7,Batdâmbâng,Cambodia,205,1.18,6.27,7.45,1.53,4.3,293,0.6,2.54,37.1,31,32
+8,Sakon Nakhon,Thailand,203,0.16,7,7.16,1.45,4.1,470,0.95,1.52,0,29,22
+9,Roi Et,Thailand,170,0.5,7.24,7.74,1.31,3.7,574,0.97,1.35,0,19,7
+10,Udon Thani,Thailand,174,0.22,7.29,7.52,1.31,3.7,487,0.85,1.54,0,26,14

@@ -77,7 +77,10 @@ Checks:
 ## Known issues
 
 1. **Cold in the north (18–23°N).** Group-3 transplanting falls in December, with minimum temperatures of 11–16 °C in the following month. Cold stress of the dry-season crop is accepted (decision 2026-11-18).
-   - Check after the historical runs: list and map cells with dry-season yield below 2 t/ha.
+   - **Check done (2026-11-19, `python -m analysis.mekong_irrigation_potential.check_dry_season`):** no cell has a mean dry-season yield below 2 t/ha in any run.
+     - Historical: lowest cell mean 3.5 t/ha with AgERA5, 3.8–4.2 t/ha with NEX; below 2 t/ha in ≤ 0.3 % of seasons. Area-weighted mean at 18–22°N: 6.6 t/ha (AgERA5), 6.0–6.2 t/ha (NEX), against 6.8 / 6.5 t/ha south of 14°N.
+     - **Caveat: AquaCrop's PaddyRice parameters respond little to the cool season.** Development runs in calendar days (`CalendarType=1`), so cold does not lengthen the season. Cold stress at pollination starts only below a minimum temperature of 8 °C (`Tmin_up`; full failure at 3 °C). Minimum temperatures of 11–16 °C therefore act only through the transpiration cold stress (`GDD_up=10` growing degree-days per day). The absence of low yields is a property of the crop parameters as much as of the climate.
+   - **Heat in the far future.** Below 2 t/ha in up to 11.8 % of dry seasons (ACCESS-CM2 ssp585, 2070–2100; other runs ≤ 3.9 %). These are near-total failures (mean 0.5 t/ha) at 14–18°N, mostly harvested in April. From 60 to 30 days before harvest (around flowering), the maximum temperature averages 41 °C and exceeds 35 °C on 94 % of days (35 °C is where AquaCrop's heat stress at pollination begins; full failure at 40 °C). Cause: heat stress at flowering, not water; the crop is irrigated to 100 %.
 2. **MARC resolution:** the 0.5° grid shows as blocks of identical dates on the model grids.
 3. **Fixed dates:** the same dates are used for every year and climate scenario. Adaptive planting is tested only if the validation calls for it.
 

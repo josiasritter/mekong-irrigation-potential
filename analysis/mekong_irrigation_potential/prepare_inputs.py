@@ -101,22 +101,22 @@ class _Tee:
 
 
 @contextlib.contextmanager
-def logged(study, name):
+def logged(study, name, prefix="prepare"):
     """Copy everything printed (including the stage packages' output) to a log file."""
     log_dir = study["data_root"] / "logs"
     log_dir.mkdir(parents=True, exist_ok=True)
-    log_file = log_dir / f"prepare_{name}_{datetime.now():%Y%m%d_%H%M%S}.log"
+    log_file = log_dir / f"{prefix}_{name}_{datetime.now():%Y%m%d_%H%M%S}.log"
     with open(log_file, "w") as fh, contextlib.redirect_stdout(_Tee(sys.stdout, fh)), \
             contextlib.redirect_stderr(_Tee(sys.stderr, fh)):
         print(f"Log: {log_file}")
         yield
 
 
-def write_record(directory, name, settings):
+def write_record(directory, name, settings, prefix="prepare"):
     """Write the settings and code provenance of a step next to its outputs."""
     directory.mkdir(parents=True, exist_ok=True)
     record = {"step": name, "settings": settings, "provenance": provenance()}
-    with open(directory / f"prepare_{name}.json", "w") as fh:
+    with open(directory / f"{prefix}_{name}.json", "w") as fh:
         json.dump(record, fh, indent=2, default=str)
 
 

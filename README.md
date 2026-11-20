@@ -11,7 +11,8 @@ Demonstration case for the GeoAquaCrop toolchain: how much rice production on to
 | `analysis/mekong_irrigation_potential/` | Pipeline code: preprocessing calls, run driver, post-processing |
 | `inputs/` | Domain outline; `inputs/observed/` holds the validation tables (see its README) |
 | `reports/`, `figures/`, `tables/` | Outputs for the paper |
-| `docs/` | Plan and working notes |
+| `docs/` | Plan, decisions log and method notes (crop calendar, post-processing, validation, figures) |
+| `analysis/observed_data/` | Download and parsing scripts for the observed statistics (copies; absolute paths) |
 
 Data (climate, static inputs, run outputs) lives outside git under `data_root`.
 

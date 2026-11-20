@@ -1,0 +1,133 @@
+country,province_source,GID_1,method,NAME_1
+Cambodia,Banteay Meanchey,KHM.1_1,name,BântéayMéanchey
+Cambodia,Battambang,KHM.2_1,name,Batdâmbâng
+Cambodia,Kampong Cham,KHM.3_1,name,KâmpóngCham
+Cambodia,Kampong Chhnang,KHM.4_1,name,KâmpóngChhnang
+Cambodia,Kampong Speu,KHM.5_1,name,KâmpóngSpœ
+Cambodia,Kampong Thom,KHM.6_1,name,KâmpóngThum
+Cambodia,Kampot,KHM.7_1,name,Kâmpôt
+Cambodia,Kandal,KHM.8_1,name,Kândal
+Cambodia,Kep,KHM.10_1,name,Kep
+Cambodia,Koh Kong,KHM.9_1,name,KaôhKong
+Cambodia,Kratie,KHM.11_1,name,Krâchéh
+Cambodia,Mondul Kiri,KHM.14_1,name,MôndólKiri
+Cambodia,Oddar Meanchey,KHM.15_1,name,OtdarMeanChey
+Cambodia,Pailin,KHM.12_1,name,KrongPailin
+Cambodia,Phnom Penh,KHM.16_1,name,PhnomPenh
+Cambodia,Preah Sihanouk,KHM.13_1,override,KrongPreahSihanouk
+Cambodia,Preah Vihear,KHM.18_1,name,PreahVihéar
+Cambodia,Prey Veng,KHM.19_1,name,PreyVêng
+Cambodia,Pursat,KHM.17_1,name,Pouthisat
+Cambodia,Ratanak Kiri,KHM.20_1,override,Rôtânôkiri
+Cambodia,Siem Reap,KHM.21_1,name,Siemréab
+Cambodia,Stung Treng,KHM.22_1,name,StœngTrêng
+Cambodia,Svay Rieng,KHM.23_1,name,SvayRieng
+Cambodia,Takeo,KHM.24_1,name,Takêv
+Cambodia,Tbong Khmum,KHM.25_1,name,TbongKhmum
+Laos,Attapeu,LAO.1_1,name,Attapu
+Laos,Bokeo,LAO.2_1,name,Bokeo
+Laos,Borikhamxay,LAO.3_1,override,Bolikhamxai
+Laos,Champasack,LAO.4_1,override,Champasak
+Laos,Huaphanh,LAO.5_1,name,Houaphan
+Laos,Khammuane,LAO.6_1,override,Khammouan
+Laos,Luangnamtha,LAO.7_1,name,LouangNamtha
+Laos,Luangprabang,LAO.8_1,override,Louangphrabang
+Laos,Oudomxay,LAO.9_1,name,Oudômxai
+Laos,Phongsaly,LAO.10_1,name,Phôngsali
+Laos,Saravane,LAO.11_1,name,Saravan
+Laos,Savannakhet,LAO.12_1,name,Savannakhét
+Laos,Sekong,LAO.17_1,name,Xékong
+Laos,Vientiane,LAO.14_1,override,Vientiane
+Laos,Vientiane Cap,LAO.13_1,override,Vientiane[prefecture]
+Laos,Vientiane Capita,LAO.13_1,override,Vientiane[prefecture]
+Laos,Vientiane Capital,LAO.13_1,override,Vientiane[prefecture]
+Laos,Xayaboury,LAO.15_1,override,Xaignabouri
+Laos,Xayabury,LAO.15_1,override,Xaignabouri
+Laos,Xaysomboon,LAO.16_1,override,Xaisômboun
+Laos,Xaysomboon SR,,override,
+Laos,Xaysomboun,LAO.16_1,name,Xaisômboun
+Laos,Xiengkhuang,LAO.18_1,override,Xiangkhoang
+Thailand,Amnat Charoen,THA.1_1,name,AmnatCharoen
+Thailand,Ang Thong,THA.2_1,name,AngThong
+Thailand,Bangkok,THA.3_1,name,BangkokMetropolis
+Thailand,Bueng Kan,THA.4_1,name,BuengKan
+Thailand,Buri Ram,THA.5_1,name,BuriRam
+Thailand,Chachoengsao,THA.6_1,name,Chachoengsao
+Thailand,Chai Nat,THA.7_1,name,ChaiNat
+Thailand,Chaiyaphum,THA.8_1,name,Chaiyaphum
+Thailand,Chanthaburi,THA.9_1,name,Chanthaburi
+Thailand,Chiang Mai,THA.10_1,name,ChiangMai
+Thailand,Chiang Rai,THA.11_1,name,ChiangRai
+Thailand,Chon Buri,THA.12_1,name,ChonBuri
+Thailand,Chumphon,THA.13_1,name,Chumphon
+Thailand,Kalasin,THA.14_1,name,Kalasin
+Thailand,Kamphaeng Phet,THA.15_1,name,KamphaengPhet
+Thailand,Kanchanaburi,THA.16_1,name,Kanchanaburi
+Thailand,Khon Kaen,THA.17_1,name,KhonKaen
+Thailand,Krabi,THA.18_1,name,Krabi
+Thailand,Lampang,THA.19_1,name,Lampang
+Thailand,Lamphun,THA.20_1,name,Lamphun
+Thailand,Loei,THA.21_1,name,Loei
+Thailand,Lop Buri,THA.22_1,name,LopBuri
+Thailand,Mae Hong Son,THA.23_1,name,MaeHongSon
+Thailand,Maha Sarakham,THA.24_1,name,MahaSarakham
+Thailand,Mukdahan,THA.25_1,name,Mukdahan
+Thailand,Nakhon Nayok,THA.26_1,name,NakhonNayok
+Thailand,Nakhon Pathom,THA.27_1,name,NakhonPathom
+Thailand,Nakhon Phanom,THA.28_1,name,NakhonPhanom
+Thailand,Nakhon Ratchasima,THA.29_1,name,NakhonRatchasima
+Thailand,Nakhon Sawan,THA.30_1,name,NakhonSawan
+Thailand,Nakhon Si Thammarat,THA.31_1,name,NakhonSiThammarat
+Thailand,Nan,THA.32_1,name,Nan
+Thailand,Narathiwat,THA.33_1,name,Narathiwat
+Thailand,Nong Bua Lam Phu,THA.34_1,name,NongBuaLamPhu
+Thailand,Nong Khai,THA.35_1,name,NongKhai
+Thailand,Nonthaburi,THA.36_1,name,Nonthaburi
+Thailand,Pathum Thani,THA.37_1,name,PathumThani
+Thailand,Pattani,THA.38_1,name,Pattani
+Thailand,Phangnga,THA.39_1,name,Phangnga
+Thailand,Phatthalung,THA.40_1,name,Phatthalung
+Thailand,Phayao,THA.41_1,name,Phayao
+Thailand,Phetchabun,THA.42_1,name,Phetchabun
+Thailand,Phetchaburi,THA.43_1,name,Phetchaburi
+Thailand,Phichit,THA.44_1,name,Phichit
+Thailand,Phitsanulok,THA.45_1,name,Phitsanulok
+Thailand,Phra Nakhon Si Ayutthaya,THA.46_1,name,PhraNakhonSiAyutthaya
+Thailand,Phrae,THA.47_1,name,Phrae
+Thailand,Phuket,THA.48_1,name,Phuket
+Thailand,Prachin Buri,THA.49_1,name,PrachinBuri
+Thailand,Prachuap Khiri Khan,THA.50_1,name,PrachuapKhiriKhan
+Thailand,Ranong,THA.51_1,name,Ranong
+Thailand,Ratchaburi,THA.52_1,name,Ratchaburi
+Thailand,Rayong,THA.53_1,name,Rayong
+Thailand,Roi Et,THA.54_1,name,RoiEt
+Thailand,Sa Kaeo,THA.55_1,name,SaKaeo
+Thailand,Sakon Nakhon,THA.56_1,name,SakonNakhon
+Thailand,Samut Prakan,THA.57_1,name,SamutPrakan
+Thailand,Samut Sakhon,THA.58_1,name,SamutSakhon
+Thailand,Samut Songkhram,THA.59_1,name,SamutSongkhram
+Thailand,Saraburi,THA.60_1,name,Saraburi
+Thailand,Satun,THA.61_1,name,Satun
+Thailand,Si Sa Ket,THA.62_1,name,SiSaKet
+Thailand,Sing Buri,THA.63_1,name,SingBuri
+Thailand,Songkhla,THA.64_1,name,Songkhla
+Thailand,Sukhothai,THA.65_1,name,Sukhothai
+Thailand,Suphan Buri,THA.66_1,name,SuphanBuri
+Thailand,Surat Thani,THA.67_1,name,SuratThani
+Thailand,Surin,THA.68_1,name,Surin
+Thailand,Tak,THA.69_1,name,Tak
+Thailand,Trang,THA.70_1,name,Trang
+Thailand,Trat,THA.71_1,name,Trat
+Thailand,Ubon Ratchathani,THA.72_1,name,UbonRatchathani
+Thailand,Udon Thani,THA.73_1,name,UdonThani
+Thailand,Uthai Thani,THA.74_1,name,UthaiThani
+Thailand,Uttaradit,THA.75_1,name,Uttaradit
+Thailand,Yala,THA.76_1,name,Yala
+Thailand,Yasothon,THA.77_1,name,Yasothon
+Viet Nam,An Giang,VNM.1_1,name,AnGiang
+Viet Nam,Dak Lak,VNM.15_1,name,ĐắkLắk
+Viet Nam,Dak Nong,VNM.16_1,name,ĐắkNông
+Viet Nam,Dien Bien,VNM.20_1,name,ĐiệnBiên
+Viet Nam,Gia Lai,VNM.21_1,name,GiaLai
+Viet Nam,Kon Tum,VNM.34_1,name,KonTum
+Viet Nam,Quang Tri,VNM.50_1,name,QuảngTrị

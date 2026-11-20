@@ -1,0 +1,16 @@
+country,province_source,GID_1,note
+Cambodia,Preah Sihanouk,KHM.13_1,GADM KrongPreahSihanouk
+Cambodia,Ratanak Kiri,KHM.20_1,GADM Rôtânôkiri
+Laos,Borikhamxay,LAO.3_1,GADM Bolikhamxai
+Laos,Champasack,LAO.4_1,GADM Champasak
+Laos,Khammuane,LAO.6_1,GADM Khammouan
+Laos,Luangprabang,LAO.8_1,GADM Louangphrabang
+Laos,Vientiane,LAO.14_1,Vientiane province (not the capital)
+Laos,Vientiane Cap,LAO.13_1,Vientiane Capital = GADM Vientiane[prefecture]
+Laos,Vientiane Capita,LAO.13_1,Vientiane Capital = GADM Vientiane[prefecture]
+Laos,Vientiane Capital,LAO.13_1,Vientiane Capital = GADM Vientiane[prefecture]
+Laos,Xayaboury,LAO.15_1,GADM Xaignabouri
+Laos,Xayabury,LAO.15_1,GADM Xaignabouri
+Laos,Xaysomboon,LAO.16_1,"province since 2013, GADM Xaisômboun"
+Laos,Xaysomboon SR,,"special region 1994-2006, other boundaries than the 2013 province: not used"
+Laos,Xiengkhuang,LAO.18_1,GADM Xiangkhoang

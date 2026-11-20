@@ -215,9 +215,6 @@ download date and licence for each:
 - Laos: Lao Statistics Bureau statistical yearbooks, wet/dry season rice by
   province.
 - National totals: FAOSTAT.
-- Calendars / phenology for the calendar test: MARC itself, RiceAtlas (IRRI),
-  and any published MODIS/Sentinel-based rice transplanting-date product for
-  the Mekong.
 
 Use `gac.simulate.build_reference` to turn the province tables into the
 reference GeoJSON the simulate stage expects (one for wet-season, one for
@@ -225,13 +222,9 @@ dry-season yields).
 
 Validation checks:
 
-1. `RF_WS` (AgERA5, 1996–2025) vs observed wet-season yields: province-level
+1. `RF_WS` (AgERA5, 1996–2025) vs observed wet-season yields: country-level and province-level
    bias, r, RMSE; time-series plots for the largest rice provinces.
-2. Modelled wet-season irrigated-minus-rainfed gap vs observed
-   (second-season − wet-season) yield difference by province. Treat this as a
-   plausibility check only: the observed split is a proxy, and dry-season
-   yields are higher for radiation and variety reasons too.
-3. Drought years (2015–16, 2019–20): does `RF_WS` reproduce the observed
+2. Drought years (2015–16, 2019–20): does `RF_WS` reproduce the observed
    yield dips?
 
 Do not apply yield bias-correction in the production runs by default; keep it
@@ -243,17 +236,20 @@ report results both ways only if I ask.
 Minimum set (matplotlib/cartopy, 0.1° maps clipped to the basin, consistent
 colour scales across periods):
 
-1. Study domain: rainfed rice area (SPAM 2020), countries, main river.
-2. Calendar test summary (one figure).
-3. Historical (AgERA5) maps: `Y(RF_WS)`, `G_ws`, `Y_ds`, `G_tot`, `I_tot`,
+1. Historical (AgERA5) maps: `Y(RF_WS)`, `G_ws`, `Y_ds`, `G_tot`, `I_tot`,
    `WP_exp`.
-4. Future change maps for `G_tot` and `I_tot`: near/far × ssp245/ssp585,
+2. Future change maps for `G_tot` and `I_tot`: near/far × ssp245/ssp585,
    with hatching where fewer than 3 of 4 GCMs agree on sign.
-5. Country-level bars: production gain split into `G_ws` and `Y_ds`
+3. Country-level bars: production gain split into `G_ws` and `Y_ds`
    contributions, historical and future, with ensemble range.
-6. "Most promising areas" map (gain vs water cost classes) and top-10
+4. "Most promising areas" map (gain vs water cost classes) and top-10
    province table.
-7. Validation figure (modelled vs observed province yields; drought years).
+
+Always overlay the river lines in dark blue on top of maps. They are saved here: file:///Users/ritterj1/GIS_data/basins/mekong/mekong_coarse.shp 
+
+Use colour scales that are colour-blind friendly.
+
+For style (fonts, legends, annotations, labels), refer to the figures in /Users/ritterj1/Drafts/2025_AquaCropGrid/highplains_figs. These figures are for a second demonstration case in the paper and the style should be consistent across cases. The same colour scale should be used only when showing the same variable.
 
 Save figures as PDF and PNG under `figures/`, tables as CSV under `tables/`.
 

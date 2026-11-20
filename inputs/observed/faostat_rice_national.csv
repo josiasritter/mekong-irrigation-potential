@@ -1,0 +1,211 @@
+country,iso3,year,area_harvested_ha,production_t,yield_t_ha,flags
+"China, mainland",CHN,1990,33064704.0,189331008.0,5.7261,area:A;prod:A;yield:A
+"China, mainland",CHN,1991,32590000.0,183813000.0,5.6402,area:A;prod:A;yield:A
+"China, mainland",CHN,1992,32090208.0,186222000.0,5.8031,area:A;prod:A;yield:A
+"China, mainland",CHN,1993,30355000.0,177514000.0,5.8479,area:A;prod:A;yield:A
+"China, mainland",CHN,1994,30171400.0,175932992.0,5.8311,area:A;prod:A;yield:A
+"China, mainland",CHN,1995,30744000.0,185226000.0,6.0248,area:A;prod:A;yield:A
+"China, mainland",CHN,1996,31406130.0,195102000.0,6.2122,area:A;prod:A;yield:A
+"China, mainland",CHN,1997,31765000.0,200730000.0,6.3192,area:A;prod:A;yield:A
+"China, mainland",CHN,1998,31213800.0,198712400.0,6.3662,area:A;prod:A;yield:A
+"China, mainland",CHN,1999,31284000.0,198487008.0,6.3447,area:A;prod:A;yield:A
+"China, mainland",CHN,2000,29961720.0,187907700.0,6.2716,area:A;prod:A;yield:A
+"China, mainland",CHN,2001,28812380.0,177580300.0,6.1633,area:A;prod:A;yield:A
+"China, mainland",CHN,2002,28201540.0,174538500.0,6.189,area:A;prod:A;yield:A
+"China, mainland",CHN,2003,26507830.0,160655600.0,6.0607,area:A;prod:A;yield:A
+"China, mainland",CHN,2004,28378830.0,179087600.0,6.3106,area:A;prod:A;yield:A
+"China, mainland",CHN,2005,28847180.0,180588400.0,6.2602,area:A;prod:A;yield:A
+"China, mainland",CHN,2006,28937890.0,181718400.0,6.2796,area:A;prod:A;yield:A
+"China, mainland",CHN,2007,28972760.0,186381000.0,6.433,area:A;prod:A;yield:A
+"China, mainland",CHN,2008,29350260.0,192612200.0,6.5625,area:A;prod:A;yield:A
+"China, mainland",CHN,2009,29793020.0,196196700.0,6.5853,area:A;prod:A;yield:A
+"China, mainland",CHN,2010,30096900.0,197225700.0,6.553,area:A;prod:A;yield:A
+"China, mainland",CHN,2011,30338400.0,202882500.0,6.6873,area:A;prod:A;yield:A
+"China, mainland",CHN,2012,30476000.0,206532300.0,6.7769,area:A;prod:A;yield:A
+"China, mainland",CHN,2013,30709700.0,206285600.0,6.7173,area:A;prod:A;yield:A
+"China, mainland",CHN,2014,30765100.0,209609100.0,6.8132,area:A;prod:A;yield:A
+"China, mainland",CHN,2015,30784000.0,212142000.0,6.8913,area:A;prod:A;yield:A
+"China, mainland",CHN,2016,30746000.0,211094000.0,6.8657,area:A;prod:A;yield:A
+"China, mainland",CHN,2017,30747190.0,212675900.0,6.9169,area:A;prod:A;yield:A
+"China, mainland",CHN,2018,30189450.0,212129000.0,7.0266,area:A;prod:A;yield:A
+"China, mainland",CHN,2019,29690000.0,209614000.0,7.0601,area:A;prod:A;yield:A
+"China, mainland",CHN,2020,30080000.0,211860000.0,7.0432,area:A;prod:A;yield:A
+"China, mainland",CHN,2021,29921200.0,212843000.0,7.1135,area:A;prod:A;yield:A
+"China, mainland",CHN,2022,29450000.0,208494800.0,7.0796,area:A;prod:A;yield:A
+"China, mainland",CHN,2023,28949100.0,206603200.0,7.1368,area:A;prod:A;yield:A
+"China, mainland",CHN,2024,29006900.0,207530000.0,7.1545,area:A;prod:A;yield:A
+Cambodia,KHM,1990,1855000.0,2500000.0,1.3477,area:A;prod:A;yield:A
+Cambodia,KHM,1991,1719000.0,2400000.0,1.3962,area:A;prod:A;yield:A
+Cambodia,KHM,1992,1685400.0,2221000.0,1.3178,area:A;prod:A;yield:A
+Cambodia,KHM,1993,1823625.0,2383350.0,1.3069,area:A;prod:A;yield:A
+Cambodia,KHM,1994,1494600.0,2223500.0,1.4877,area:A;prod:A;yield:A
+Cambodia,KHM,1995,1924000.0,3447800.0,1.792,area:A;prod:A;yield:A
+Cambodia,KHM,1996,1879000.0,3404000.0,1.8116,area:A;prod:A;yield:A
+Cambodia,KHM,1997,1928689.0,3414917.0,1.7706,area:A;prod:A;yield:A
+Cambodia,KHM,1998,1962566.0,3509871.0,1.7884,area:A;prod:A;yield:A
+Cambodia,KHM,1999,2079442.0,4040900.0,1.9433,area:A;prod:A;yield:A
+Cambodia,KHM,2000,1903159.0,4026092.0,2.1155,area:A;prod:A;yield:A
+Cambodia,KHM,2001,1980295.0,4099016.0,2.0699,area:A;prod:A;yield:A
+Cambodia,KHM,2002,1994645.0,3822509.0,1.9164,area:A;prod:A;yield:A
+Cambodia,KHM,2003,2242036.0,4710957.0,2.1012,area:A;prod:A;yield:A
+Cambodia,KHM,2004,2109050.0,4170284.0,1.9773,area:A;prod:A;yield:A
+Cambodia,KHM,2005,2414500.0,5986200.0,2.4793,area:A;prod:A;yield:A
+Cambodia,KHM,2006,2516415.0,6264123.0,2.4893,area:A;prod:A;yield:A
+Cambodia,KHM,2007,2566000.0,6727000.0,2.6216,area:A;prod:A;yield:A
+Cambodia,KHM,2008,2613363.0,7175473.0,2.7457,area:A;prod:A;yield:A
+Cambodia,KHM,2009,2674603.0,7585870.0,2.8363,area:A;prod:A;yield:A
+Cambodia,KHM,2010,2776507.0,8245320.0,2.9697,area:A;prod:A;yield:A
+Cambodia,KHM,2011,2968529.0,8779000.0,2.9574,area:A;prod:A;yield:A
+Cambodia,KHM,2012,3007545.0,9290940.0,3.0892,area:A;prod:A;yield:A
+Cambodia,KHM,2013,2969000.0,9390000.0,3.1627,area:A;prod:A;yield:A
+Cambodia,KHM,2014,3029000.0,9324000.0,3.0782,area:A;prod:A;yield:A
+Cambodia,KHM,2015,3026000.0,9335000.0,3.0849,area:A;prod:A;yield:A
+Cambodia,KHM,2016,3100000.0,9952000.0,3.2103,area:A;prod:A;yield:A
+Cambodia,KHM,2017,3190000.0,10518000.0,3.2972,area:A;prod:A;yield:A
+Cambodia,KHM,2018,3248000.0,10892000.0,3.3534,area:A;prod:A;yield:A
+Cambodia,KHM,2019,3264000.0,10885700.0,3.3351,area:A;prod:A;yield:A
+Cambodia,KHM,2020,3269000.0,10936000.0,3.3454,area:A;prod:A;yield:A
+Cambodia,KHM,2021,3498000.0,12207000.0,3.4897,area:A;prod:A;yield:A
+Cambodia,KHM,2022,3341800.0,11851700.0,3.5465,area:A;prod:A;yield:A
+Cambodia,KHM,2023,3661200.0,13186400.0,3.6017,area:A;prod:A;yield:A
+Cambodia,KHM,2024,3897096.0,14200000.0,3.6437,area:I;prod:X;yield:E
+Lao PDR,LAO,1990,650300.0,1491495.0,2.2935,area:A;prod:A;yield:A
+Lao PDR,LAO,1991,556878.0,1223830.0,2.1977,area:A;prod:A;yield:A
+Lao PDR,LAO,1992,565749.0,1502361.0,2.6555,area:A;prod:A;yield:A
+Lao PDR,LAO,1993,551708.0,1250630.0,2.2668,area:A;prod:A;yield:A
+Lao PDR,LAO,1994,610960.0,1577023.0,2.5812,area:A;prod:A;yield:A
+Lao PDR,LAO,1995,559900.0,1417829.0,2.5323,area:A;prod:A;yield:A
+Lao PDR,LAO,1996,553741.0,1413500.0,2.5526,area:A;prod:A;yield:A
+Lao PDR,LAO,1997,601295.0,1660000.0,2.7607,area:A;prod:A;yield:A
+Lao PDR,LAO,1998,617538.0,1674500.0,2.7116,area:A;prod:A;yield:A
+Lao PDR,LAO,1999,717577.0,2102815.0,2.9304,area:A;prod:A;yield:A
+Lao PDR,LAO,2000,719370.0,2201700.0,3.0606,area:A;prod:A;yield:A
+Lao PDR,LAO,2001,746775.0,2334700.0,3.1264,area:A;prod:A;yield:A
+Lao PDR,LAO,2002,738104.0,2416500.0,3.2739,area:A;prod:A;yield:A
+Lao PDR,LAO,2003,756317.0,2375100.0,3.1403,area:A;prod:A;yield:A
+Lao PDR,LAO,2004,770320.0,2529000.0,3.2831,area:A;prod:A;yield:A
+Lao PDR,LAO,2005,736020.0,2568000.0,3.489,area:A;prod:A;yield:A
+Lao PDR,LAO,2006,742905.0,2663700.0,3.5855,area:A;prod:A;yield:A
+Lao PDR,LAO,2007,727863.0,2710050.0,3.7233,area:A;prod:A;yield:A
+Lao PDR,LAO,2008,786265.0,2969910.0,3.7772,area:A;prod:A;yield:A
+Lao PDR,LAO,2009,818561.0,3144800.0,3.8419,area:A;prod:A;yield:A
+Lao PDR,LAO,2010,855114.0,3070640.0,3.5909,area:A;prod:A;yield:A
+Lao PDR,LAO,2011,817250.0,3065760.0,3.7513,area:A;prod:A;yield:A
+Lao PDR,LAO,2012,933767.0,3489210.0,3.7367,area:A;prod:A;yield:A
+Lao PDR,LAO,2013,891190.0,3414560.0,3.8315,area:A;prod:A;yield:A
+Lao PDR,LAO,2014,957836.0,4002424.74,4.1786,area:A;prod:A;yield:A
+Lao PDR,LAO,2015,965152.0,4102000.0,4.2501,area:A;prod:A;yield:A
+Lao PDR,LAO,2016,973327.0,4148800.0,4.2625,area:A;prod:A;yield:A
+Lao PDR,LAO,2017,956134.0,4039779.0,4.2251,area:A;prod:A;yield:A
+Lao PDR,LAO,2018,848174.0,3584700.0,4.2264,area:A;prod:A;yield:A
+Lao PDR,LAO,2019,850700.0,3534500.0,4.1548,area:A;prod:A;yield:A
+Lao PDR,LAO,2020,921700.0,3519100.0,3.8181,area:A;prod:A;yield:A
+Lao PDR,LAO,2021,939662.0,3660550.0,3.8956,area:A;prod:A;yield:A
+Lao PDR,LAO,2022,957629.0,3781580.0,3.9489,area:A;prod:A;yield:A
+Lao PDR,LAO,2023,966672.0,3900200.0,4.0347,area:A;prod:A;yield:A
+Lao PDR,LAO,2024,912998.0,3750740.0,4.1082,area:A;prod:A;yield:A
+Myanmar,MMR,1990,4760000.0,13971800.0,2.9353,area:A;prod:A;yield:A
+Myanmar,MMR,1991,4575000.0,13202000.0,2.8857,area:A;prod:A;yield:A
+Myanmar,MMR,1992,5056147.0,14835000.0,2.9341,area:A;prod:A;yield:A
+Myanmar,MMR,1993,5486733.0,16757000.0,3.0541,area:A;prod:A;yield:A
+Myanmar,MMR,1994,5742090.0,18192000.0,3.1682,area:A;prod:A;yield:A
+Myanmar,MMR,1995,6031845.0,17950000.0,2.9759,area:A;prod:A;yield:A
+Myanmar,MMR,1996,5767585.0,17673000.0,3.0642,area:A;prod:A;yield:A
+Myanmar,MMR,1997,5407414.0,16651000.0,3.0793,area:A;prod:A;yield:A
+Myanmar,MMR,1998,5458000.0,17075000.0,3.1284,area:A;prod:A;yield:A
+Myanmar,MMR,1999,6209906.0,20122000.0,3.2403,area:A;prod:A;yield:A
+Myanmar,MMR,2000,6301771.0,21320000.0,3.3832,area:A;prod:A;yield:A
+Myanmar,MMR,2001,6411036.0,21912000.0,3.4179,area:A;prod:A;yield:A
+Myanmar,MMR,2002,6377000.0,21805449.0,3.4194,area:A;prod:A;yield:A
+Myanmar,MMR,2003,6528000.0,23135461.0,3.544,area:A;prod:A;yield:A
+Myanmar,MMR,2004,6808000.0,24750973.0,3.6356,area:A;prod:A;yield:A
+Myanmar,MMR,2005,7383000.0,27683296.0,3.7496,area:A;prod:A;yield:A
+Myanmar,MMR,2006,8074000.0,30923479.0,3.83,area:A;prod:A;yield:A
+Myanmar,MMR,2007,8011000.0,31450808.0,3.926,area:A;prod:A;yield:A
+Myanmar,MMR,2008,8078000.0,32572528.0,4.0323,area:A;prod:A;yield:A
+Myanmar,MMR,2009,8058000.0,32681246.0,4.0558,area:A;prod:A;yield:A
+Myanmar,MMR,2010,8012000.0,32580000.0,4.0664,area:A;prod:A;yield:A
+Myanmar,MMR,2011,7567000.0,29010000.0,3.8338,area:A;prod:A;yield:A
+Myanmar,MMR,2012,6988800.0,26637800.0,3.8115,area:A;prod:A;yield:A
+Myanmar,MMR,2013,6952900.0,26795300.0,3.8538,area:A;prod:A;yield:A
+Myanmar,MMR,2014,6869400.0,26848100.0,3.9084,area:A;prod:A;yield:A
+Myanmar,MMR,2015,6769500.0,26630700.0,3.9339,area:A;prod:A;yield:A
+Myanmar,MMR,2016,6724000.0,26085100.0,3.8794,area:A;prod:A;yield:A
+Myanmar,MMR,2017,6745500.0,26035800.0,3.8597,area:A;prod:A;yield:A
+Myanmar,MMR,2018,7149300.0,28016100.0,3.9187,area:A;prod:A;yield:A
+Myanmar,MMR,2019,6921000.0,26691400.0,3.8566,area:A;prod:A;yield:A
+Myanmar,MMR,2020,6830000.0,26399600.0,3.8652,area:A;prod:A;yield:A
+Myanmar,MMR,2021,7043300.0,27438300.0,3.8957,area:A;prod:A;yield:A
+Myanmar,MMR,2022,7090300.0,27983100.0,3.9467,area:A;prod:A;yield:A
+Myanmar,MMR,2023,6441839.0,25650000.0,3.9818,area:I;prod:X;yield:E
+Myanmar,MMR,2024,7016173.0,27650000.0,3.9409,area:I;prod:X;yield:E
+Thailand,THA,1990,8791885.0,17193216.0,1.9556,area:A;prod:A;yield:A
+Thailand,THA,1991,8935000.0,19809000.0,2.217,area:A;prod:A;yield:A
+Thailand,THA,1992,9213000.0,20184000.0,2.1908,area:A;prod:A;yield:A
+Thailand,THA,1993,8648000.0,19098000.0,2.2084,area:A;prod:A;yield:A
+Thailand,THA,1994,8777000.0,20125000.0,2.2929,area:A;prod:A;yield:A
+Thailand,THA,1995,8848000.0,20679000.0,2.3371,area:A;prod:A;yield:A
+Thailand,THA,1996,9197000.0,22069000.0,2.3996,area:A;prod:A;yield:A
+Thailand,THA,1997,9795000.0,23339000.0,2.3827,area:A;prod:A;yield:A
+Thailand,THA,1998,9626000.0,23454000.0,2.4365,area:A;prod:A;yield:A
+Thailand,THA,1999,9774000.0,23351000.0,2.3891,area:A;prod:A;yield:A
+Thailand,THA,2000,9715160.0,24944000.0,2.5675,area:A;prod:A;yield:A
+Thailand,THA,2001,10180000.0,28466000.0,2.7963,area:A;prod:A;yield:A
+Thailand,THA,2002,9472800.0,27510307.0,2.9041,area:A;prod:A;yield:A
+Thailand,THA,2003,10192160.0,29918205.0,2.9354,area:A;prod:A;yield:A
+Thailand,THA,2004,10085280.0,29321000.0,2.9073,area:A;prod:A;yield:A
+Thailand,THA,2005,10042080.0,29774000.0,2.9649,area:A;prod:A;yield:A
+Thailand,THA,2006,10139520.0,29940000.0,2.9528,area:A;prod:A;yield:A
+Thailand,THA,2007,10227840.0,30465000.0,2.9786,area:A;prod:A;yield:A
+Thailand,THA,2008,10747785.0,32403269.0,3.0149,area:A;prod:A;yield:A
+Thailand,THA,2009,10740268.0,31944928.0,2.9743,area:A;prod:A;yield:A
+Thailand,THA,2010,11932298.0,34710003.0,2.9089,area:A;prod:A;yield:A
+Thailand,THA,2011,11649478.0,36128135.0,3.1013,area:A;prod:A;yield:A
+Thailand,THA,2012,12278889.0,39469250.0,3.2144,area:A;prod:A;yield:A
+Thailand,THA,2013,11855873.0,37856470.0,3.1931,area:A;prod:A;yield:A
+Thailand,THA,2014,11702085.0,35942057.0,3.0714,area:A;prod:A;yield:A
+Thailand,THA,2015,10160728.0,29658539.0,2.9189,area:A;prod:A;yield:A
+Thailand,THA,2016,9860100.0,28346345.0,2.8749,area:A;prod:A;yield:A
+Thailand,THA,2017,10458562.0,31555194.0,3.0172,area:A;prod:A;yield:A
+Thailand,THA,2018,10826007.0,33142323.0,3.0614,area:A;prod:A;yield:A
+Thailand,THA,2019,10404870.0,31234428.0,3.0019,area:A;prod:A;yield:A
+Thailand,THA,2020,10770400.0,30977600.0,2.8762,area:A;prod:A;yield:A
+Thailand,THA,2021,10970949.0,32117024.0,2.9275,area:A;prod:A;yield:A
+Thailand,THA,2022,11041540.0,32882932.48,2.9781,area:A;prod:A;yield:A
+Thailand,THA,2023,11338932.0,33851579.48,2.9854,area:A;prod:A;yield:A
+Thailand,THA,2024,11248558.0,33551336.65,2.9827,area:A;prod:A;yield:A
+Viet Nam,VNM,1990,6042800.0,19225104.0,3.1815,area:A;prod:A;yield:A
+Viet Nam,VNM,1991,6302700.0,19621904.0,3.1133,area:A;prod:A;yield:A
+Viet Nam,VNM,1992,6475400.0,21590304.0,3.3342,area:A;prod:A;yield:A
+Viet Nam,VNM,1993,6559400.0,22836600.0,3.4815,area:A;prod:A;yield:A
+Viet Nam,VNM,1994,6598600.0,23528300.0,3.5657,area:A;prod:A;yield:A
+Viet Nam,VNM,1995,6765600.0,24963700.0,3.6898,area:A;prod:A;yield:A
+Viet Nam,VNM,1996,7003800.0,26396700.0,3.7689,area:A;prod:A;yield:A
+Viet Nam,VNM,1997,7099700.0,27523900.0,3.8768,area:A;prod:A;yield:A
+Viet Nam,VNM,1998,7350801.0,29408143.0,4.0007,area:A;prod:A;yield:A
+Viet Nam,VNM,1999,7653600.0,31393800.0,4.1018,area:A;prod:A;yield:A
+Viet Nam,VNM,2000,7666300.0,32529500.0,4.2432,area:A;prod:A;yield:A
+Viet Nam,VNM,2001,7492700.0,32108400.0,4.2853,area:A;prod:A;yield:A
+Viet Nam,VNM,2002,7504300.0,34447200.0,4.5903,area:A;prod:A;yield:A
+Viet Nam,VNM,2003,7452200.0,34568800.0,4.6387,area:A;prod:A;yield:A
+Viet Nam,VNM,2004,7445300.0,36148900.0,4.8553,area:A;prod:A;yield:A
+Viet Nam,VNM,2005,7329200.0,35832900.0,4.8891,area:A;prod:A;yield:A
+Viet Nam,VNM,2006,7324800.0,35849500.0,4.8943,area:A;prod:A;yield:A
+Viet Nam,VNM,2007,7207400.0,35942700.0,4.9869,area:A;prod:A;yield:A
+Viet Nam,VNM,2008,7400200.0,38729800.0,5.2336,area:A;prod:A;yield:A
+Viet Nam,VNM,2009,7437200.0,38950200.0,5.2372,area:A;prod:A;yield:A
+Viet Nam,VNM,2010,7489400.0,40005600.0,5.3416,area:A;prod:A;yield:A
+Viet Nam,VNM,2011,7655440.0,42398344.0,5.5383,area:A;prod:A;yield:A
+Viet Nam,VNM,2012,7761314.0,43737598.0,5.6353,area:A;prod:A;yield:A
+Viet Nam,VNM,2013,7902813.0,44039100.0,5.5726,area:A;prod:A;yield:A
+Viet Nam,VNM,2014,7816476.0,44974206.0,5.7538,area:A;prod:A;yield:A
+Viet Nam,VNM,2015,7828607.0,45090561.89,5.7597,area:A;prod:A;yield:A
+Viet Nam,VNM,2016,7734722.0,43112009.81,5.5738,area:A;prod:A;yield:A
+Viet Nam,VNM,2017,7708534.0,42763682.38,5.5476,area:A;prod:A;yield:A
+Viet Nam,VNM,2018,7570741.0,44046249.56,5.818,area:A;prod:A;yield:A
+Viet Nam,VNM,2019,7451544.0,43495487.58,5.8371,area:A;prod:A;yield:A
+Viet Nam,VNM,2020,7222403.0,42764999.76,5.9212,area:A;prod:A;yield:A
+Viet Nam,VNM,2021,7219797.0,43852728.69,6.074,area:A;prod:A;yield:A
+Viet Nam,VNM,2022,7088853.0,42660798.11,6.018,area:A;prod:A;yield:A
+Viet Nam,VNM,2023,7115058.0,43497624.81,6.1135,area:A;prod:A;yield:A
+Viet Nam,VNM,2024,7063212.0,43450449.0,6.1517,area:A;prod:A;yield:A

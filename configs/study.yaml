@@ -75,3 +75,34 @@ calendar:
   search_buffer_deg: 3                # 'local' only: MARC cells around the basin used as fill sources
 calendar_test:
   years: [2010, 2020]
+
+# Phase 4 post-processing (docs/plan.md §5, docs/postprocessing.md)
+postprocess:
+  crop_year_start_doy: 121            # transplanting before 1 May belongs to the previous crop year
+  period_statistic: mean              # per cell over the 30 (29) crop years; plan: median (changed 2026-11-20)
+  failed_yield_t_ha: 0.1              # season failed: dry yield below this
+  regions:                            # GADM 4.1 level 1, downloaded to data_root/regions/gadm41
+    source: https://geodata.ucdavis.edu/gadm/gadm4.1/json/gadm41_{iso}_1.json.zip
+    countries: {CHN: China, MMR: Myanmar, LAO: Laos, THA: Thailand, KHM: Cambodia, VNM: Viet Nam}
+  promising_quantile: 0.75            # "high" = top quartile of the rainfed rice area (AgERA5 historical)
+  top_n: 10
+  top_min_area_ha: 10000              # provinces ranked only with at least this much rainfed rice
+
+# Phase 5 validation (docs/plan.md §6, docs/validation.md)
+validation:
+  paddy_moisture: 0.14                # statistics report paddy (rough rice) at ~14 % moisture; AquaCrop yield is dry matter
+  source_moisture:                    # moisture basis of observed yields where a source states one other than 14 %
+    OAE_PROV_PDF: 0.15                # Thailand OAE province tables 2007/08-2022 ("at 15 % moisture")
+    OAE_YEARBOOK_2566: 0.15           # identical values to OAE_PROV_PDF
+    OAE_YEARBOOK_2567: 0.15
+  yield_basis: planted                # observed yield per planted area where available (model yield includes failed seasons), else per harvested area
+  min_country_coverage: 0.8           # country series: years whose observed provinces hold >= 80 % of the in-basin rainfed rice area
+  drought_years: [2015, 2016, 2019, 2020]   # crop years (wet season planted in that year)
+  timeseries_provinces: 9             # largest provinces (rainfed rice area) shown as time series
+
+# Phase 6 figures (docs/plan.md §7, docs/figures.md)
+figures:
+  rivers: inputs/mekong_rivers_coarse.geojson    # river lines drawn on every map (copy of GIS_data/basins/mekong/mekong_coarse.shp)
+  map_pad_deg: 0.6                    # map extent = rainfed rice cells + this margin (no rice cells north of 22.5 N)
+  min_agreement: 3                    # change maps: dots where fewer than this many of 4 GCMs agree on the sign
+  bar_regions: [Mekong basin, Thailand, Cambodia, Laos, Viet Nam]   # China and Myanmar: < 0.1 Mt gain

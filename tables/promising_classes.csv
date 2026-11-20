@@ -1,0 +1,169 @@
+scenario,region,class_id,class_name,area_kha,share_of_area
+historical_agera5,Mekong basin,1,"high gain, high gain per water",191.139,0.0377551
+historical_agera5,Mekong basin,2,high gain,1074.33,0.212209
+historical_agera5,Mekong basin,3,high gain per water,1073.72,0.212089
+historical_agera5,Mekong basin,4,other,2723.41,0.537947
+historical_agera5,Cambodia,1,"high gain, high gain per water",149.315,0.0840318
+historical_agera5,Cambodia,2,high gain,154.765,0.0870988
+historical_agera5,Cambodia,3,high gain per water,757.01,0.426031
+historical_agera5,Cambodia,4,other,715.8,0.402839
+historical_agera5,China,1,"high gain, high gain per water",0,0
+historical_agera5,China,2,high gain,0,0
+historical_agera5,China,3,high gain per water,0.36972,1
+historical_agera5,China,4,other,0,0
+historical_agera5,Laos,1,"high gain, high gain per water",21.2132,0.0475661
+historical_agera5,Laos,2,high gain,2.33431,0.00523419
+historical_agera5,Laos,3,high gain per water,139.983,0.313883
+historical_agera5,Laos,4,other,282.442,0.633316
+historical_agera5,Myanmar,1,"high gain, high gain per water",0,0
+historical_agera5,Myanmar,2,high gain,0,0
+historical_agera5,Myanmar,3,high gain per water,13.2912,1
+historical_agera5,Myanmar,4,other,0,0
+historical_agera5,Thailand,1,"high gain, high gain per water",14.9661,0.00539807
+historical_agera5,Thailand,2,high gain,898.977,0.324249
+historical_agera5,Thailand,3,high gain per water,147.441,0.0531799
+historical_agera5,Thailand,4,other,1711.11,0.617173
+historical_agera5,Viet Nam,1,"high gain, high gain per water",5.64432,0.105345
+historical_agera5,Viet Nam,2,high gain,18.2514,0.340642
+historical_agera5,Viet Nam,3,high gain per water,15.6267,0.291655
+historical_agera5,Viet Nam,4,other,14.057,0.262358
+historical_nex,Mekong basin,1,"high gain, high gain per water",252.729,0.0499208
+historical_nex,Mekong basin,2,high gain,1021.15,0.201705
+historical_nex,Mekong basin,3,high gain per water,1024.15,0.202298
+historical_nex,Mekong basin,4,other,2764.57,0.546077
+historical_nex,Cambodia,1,"high gain, high gain per water",220.357,0.124013
+historical_nex,Cambodia,2,high gain,119.376,0.0671825
+historical_nex,Cambodia,3,high gain per water,701.82,0.394971
+historical_nex,Cambodia,4,other,735.338,0.413834
+historical_nex,China,1,"high gain, high gain per water",0,0
+historical_nex,China,2,high gain,0,0
+historical_nex,China,3,high gain per water,0.36972,1
+historical_nex,China,4,other,0,0
+historical_nex,Laos,1,"high gain, high gain per water",10.2473,0.0229774
+historical_nex,Laos,2,high gain,14.4929,0.0324972
+historical_nex,Laos,3,high gain per water,232.468,0.521261
+historical_nex,Laos,4,other,188.764,0.423265
+historical_nex,Myanmar,1,"high gain, high gain per water",0,0
+historical_nex,Myanmar,2,high gain,0,0
+historical_nex,Myanmar,3,high gain per water,13.2912,1
+historical_nex,Myanmar,4,other,0,0
+historical_nex,Thailand,1,"high gain, high gain per water",0,0
+historical_nex,Thailand,2,high gain,875.074,0.315627
+historical_nex,Thailand,3,high gain per water,67.4229,0.0243185
+historical_nex,Thailand,4,other,1829.99,0.660054
+historical_nex,Viet Nam,1,"high gain, high gain per water",22.1243,0.412927
+historical_nex,Viet Nam,2,high gain,12.2058,0.227808
+historical_nex,Viet Nam,3,high gain per water,8.78124,0.163892
+historical_nex,Viet Nam,4,other,10.4679,0.195373
+ssp245_near,Mekong basin,1,"high gain, high gain per water",259.847,0.0513269
+ssp245_near,Mekong basin,2,high gain,1002.43,0.198008
+ssp245_near,Mekong basin,3,high gain per water,1017.12,0.200908
+ssp245_near,Mekong basin,4,other,2783.2,0.549757
+ssp245_near,Cambodia,1,"high gain, high gain per water",197.796,0.111316
+ssp245_near,Cambodia,2,high gain,242.611,0.136537
+ssp245_near,Cambodia,3,high gain per water,711.456,0.400394
+ssp245_near,Cambodia,4,other,625.028,0.351754
+ssp245_near,China,1,"high gain, high gain per water",0,0
+ssp245_near,China,2,high gain,0,0
+ssp245_near,China,3,high gain per water,0.36972,1
+ssp245_near,China,4,other,0,0
+ssp245_near,Laos,1,"high gain, high gain per water",47.0417,0.105481
+ssp245_near,Laos,2,high gain,20.9769,0.0470364
+ssp245_near,Laos,3,high gain per water,219.925,0.493136
+ssp245_near,Laos,4,other,158.029,0.354347
+ssp245_near,Myanmar,1,"high gain, high gain per water",0,0
+ssp245_near,Myanmar,2,high gain,0,0
+ssp245_near,Myanmar,3,high gain per water,13.2912,1
+ssp245_near,Myanmar,4,other,0,0
+ssp245_near,Thailand,1,"high gain, high gain per water",0,0
+ssp245_near,Thailand,2,high gain,714.055,0.25755
+ssp245_near,Thailand,3,high gain per water,66.9289,0.0241403
+ssp245_near,Thailand,4,other,1991.51,0.71831
+ssp245_near,Viet Nam,1,"high gain, high gain per water",15.0098,0.280141
+ssp245_near,Viet Nam,2,high gain,24.7889,0.462658
+ssp245_near,Viet Nam,3,high gain per water,5.14608,0.0960461
+ssp245_near,Viet Nam,4,other,8.63459,0.161155
+ssp245_far,Mekong basin,1,"high gain, high gain per water",490.025,0.0967933
+ssp245_far,Mekong basin,2,high gain,778.031,0.153682
+ssp245_far,Mekong basin,3,high gain per water,778.288,0.153733
+ssp245_far,Mekong basin,4,other,3016.25,0.595791
+ssp245_far,Cambodia,1,"high gain, high gain per water",390.176,0.219584
+ssp245_far,Cambodia,2,high gain,306.817,0.17267
+ssp245_far,Cambodia,3,high gain per water,533.767,0.300394
+ssp245_far,Cambodia,4,other,546.132,0.307352
+ssp245_far,China,1,"high gain, high gain per water",0,0
+ssp245_far,China,2,high gain,0,0
+ssp245_far,China,3,high gain per water,0.36972,1
+ssp245_far,China,4,other,0,0
+ssp245_far,Laos,1,"high gain, high gain per water",67.199,0.15068
+ssp245_far,Laos,2,high gain,21.8394,0.0489704
+ssp245_far,Laos,3,high gain per water,169.706,0.38053
+ssp245_far,Laos,4,other,187.228,0.41982
+ssp245_far,Myanmar,1,"high gain, high gain per water",0,0
+ssp245_far,Myanmar,2,high gain,0,0
+ssp245_far,Myanmar,3,high gain per water,13.2912,1
+ssp245_far,Myanmar,4,other,0,0
+ssp245_far,Thailand,1,"high gain, high gain per water",7.5398,0.0027195
+ssp245_far,Thailand,2,high gain,434.544,0.156734
+ssp245_far,Thailand,3,high gain per water,56.0087,0.0202016
+ssp245_far,Thailand,4,other,2274.4,0.820345
+ssp245_far,Viet Nam,1,"high gain, high gain per water",25.1105,0.46866
+ssp245_far,Viet Nam,2,high gain,14.8312,0.276807
+ssp245_far,Viet Nam,3,high gain per water,5.14608,0.0960461
+ssp245_far,Viet Nam,4,other,8.49159,0.158486
+ssp585_near,Mekong basin,1,"high gain, high gain per water",350.949,0.069322
+ssp585_near,Mekong basin,2,high gain,914.785,0.180695
+ssp585_near,Mekong basin,3,high gain per water,931.733,0.184042
+ssp585_near,Mekong basin,4,other,2865.13,0.565941
+ssp585_near,Cambodia,1,"high gain, high gain per water",275.569,0.155085
+ssp585_near,Cambodia,2,high gain,223.999,0.126062
+ssp585_near,Cambodia,3,high gain per water,638.633,0.35941
+ssp585_near,Cambodia,4,other,638.69,0.359443
+ssp585_near,China,1,"high gain, high gain per water",0,0
+ssp585_near,China,2,high gain,0,0
+ssp585_near,China,3,high gain per water,0.36972,1
+ssp585_near,China,4,other,0,0
+ssp585_near,Laos,1,"high gain, high gain per water",52.4696,0.117652
+ssp585_near,Laos,2,high gain,28.5495,0.0640162
+ssp585_near,Laos,3,high gain per water,202.356,0.453741
+ssp585_near,Laos,4,other,162.598,0.364591
+ssp585_near,Myanmar,1,"high gain, high gain per water",0,0
+ssp585_near,Myanmar,2,high gain,0,0
+ssp585_near,Myanmar,3,high gain per water,13.2912,1
+ssp585_near,Myanmar,4,other,0,0
+ssp585_near,Thailand,1,"high gain, high gain per water",0,0
+ssp585_near,Thailand,2,high gain,645.206,0.232717
+ssp585_near,Thailand,3,high gain per water,66.9289,0.0241403
+ssp585_near,Thailand,4,other,2060.36,0.743142
+ssp585_near,Viet Nam,1,"high gain, high gain per water",22.9107,0.427604
+ssp585_near,Viet Nam,2,high gain,17.0309,0.317864
+ssp585_near,Viet Nam,3,high gain per water,10.1537,0.189509
+ssp585_near,Viet Nam,4,other,3.48393,0.0650237
+ssp585_far,Mekong basin,1,"high gain, high gain per water",598.41,0.118202
+ssp585_far,Mekong basin,2,high gain,672.553,0.132847
+ssp585_far,Mekong basin,3,high gain per water,665.701,0.131494
+ssp585_far,Mekong basin,4,other,3125.93,0.617456
+ssp585_far,Cambodia,1,"high gain, high gain per water",465.171,0.261789
+ssp585_far,Cambodia,2,high gain,340.03,0.191362
+ssp585_far,Cambodia,3,high gain per water,491.98,0.276877
+ssp585_far,Cambodia,4,other,479.71,0.269971
+ssp585_far,China,1,"high gain, high gain per water",0,0
+ssp585_far,China,2,high gain,0,0
+ssp585_far,China,3,high gain per water,0.36972,1
+ssp585_far,China,4,other,0,0
+ssp585_far,Laos,1,"high gain, high gain per water",67.1291,0.150523
+ssp585_far,Laos,2,high gain,41.0933,0.0921432
+ssp585_far,Laos,3,high gain per water,135.733,0.304352
+ssp585_far,Laos,4,other,202.018,0.452982
+ssp585_far,Myanmar,1,"high gain, high gain per water",3.90038,0.293457
+ssp585_far,Myanmar,2,high gain,0,0
+ssp585_far,Myanmar,3,high gain per water,9.39078,0.706543
+ssp585_far,Myanmar,4,other,0,0
+ssp585_far,Thailand,1,"high gain, high gain per water",40.1859,0.0144945
+ssp585_far,Thailand,2,high gain,269.85,0.0973311
+ssp585_far,Thailand,3,high gain per water,26.743,0.00964582
+ssp585_far,Thailand,4,other,2435.71,0.878529
+ssp585_far,Viet Nam,1,"high gain, high gain per water",22.0234,0.411044
+ssp585_far,Viet Nam,2,high gain,21.5797,0.402763
+ssp585_far,Viet Nam,3,high gain per water,1.48454,0.0277074
+ssp585_far,Viet Nam,4,other,8.49159,0.158486
