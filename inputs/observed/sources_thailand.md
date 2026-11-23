@@ -1,9 +1,9 @@
 # Thailand: observed province-level rice statistics, sources and notes
 
 Compiled 2026-11-20 (download date for every file below). Raw files are kept unmodified in
-`/Users/ritterj1/data/mekong/observed/raw/thailand/`. They are parsed by
-`/Users/ritterj1/data/mekong/observed/scripts/thailand_parse.py`, run as
-`/Users/ritterj1/miniconda3/envs/mekonggac/bin/python -I thailand_parse.py`.
+`<data_root>/observed/raw/thailand/`. They are parsed by
+`analysis/observed_data/thailand_parse.py`, run as
+`python -I thailand_parse.py` (environment `mekonggac`).
 
 Outputs (this folder):
 - `thailand_rice_province.csv` is the tidy table, one row per province × year × season. Forecasts are excluded, and where several sources cover the same cell only the highest-priority one is kept.

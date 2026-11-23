@@ -1,8 +1,8 @@
 # Cambodia: sources for observed province-level rice statistics
 
 Download date for all files: 2026-11-20. Raw files (unmodified) are in
-`~/data/mekong/observed/raw/cambodia/`. The parser is `~/data/mekong/observed/scripts/cambodia_parse.py`,
-and its row-by-row parse log and checks are in `~/data/mekong/observed/scripts/cambodia_parse_checks.txt`.
+`<data_root>/observed/raw/cambodia/`. The parser is `analysis/observed_data/cambodia_parse.py`,
+and its row-by-row parse log and checks are in `<data_root>/observed/scripts/cambodia_parse_checks.txt`.
 The tidy output is `inputs/observed/cambodia_rice_province.csv` (322 rows).
 
 ## Sources used in the tidy table

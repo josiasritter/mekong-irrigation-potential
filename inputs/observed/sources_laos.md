@@ -1,9 +1,9 @@
 # Lao PDR – observed rice statistics by province: sources
 
 Download date: 2026-11-20. Raw files (unmodified apart from replacing spaces/brackets in
-file names by `_`) are in `/Users/ritterj1/data/mekong/observed/raw/laos/`; scripts in
-`/Users/ritterj1/data/mekong/observed/scripts/`; intermediate parses in
-`/Users/ritterj1/data/mekong/observed/interim/`.
+file names by `_`) are in `<data_root>/observed/raw/laos/`; scripts in
+`analysis/observed_data/`; intermediate parses in
+`<data_root>/observed/interim/`.
 
 ## Outputs
 

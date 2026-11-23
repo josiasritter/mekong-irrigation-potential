@@ -2,7 +2,7 @@
 
 All values are copied from official statistics: nothing is estimated or interpolated. Every row names its source file and table (`source_id`, `source_file`, `table_ref`).
 - Raw downloads, unmodified: `<data_root>/observed/raw/<country>/` (about 940 MB, not in git).
-- Download and parsing scripts: `analysis/observed_data/`. These are copies of `<data_root>/observed/scripts/` and still contain absolute paths.
+- Download and parsing scripts: `analysis/observed_data/` (copies of `<data_root>/observed/scripts/`). Paths are taken from the repo root and `data_root` (configs/study.yaml), or passed as arguments.
 - Details per source: URLs, download dates, units, year mapping, checks and caveats are in `sources_<country>.md`.
 
 | Country | File | Seasons | Crop years | Provinces | Publisher | Licence |

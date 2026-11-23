@@ -1,9 +1,9 @@
 """Parse OAE (Office of Agricultural Economics, Thailand) province-level rice tables
 (major rice = ข้าวนาปี, wet season; second rice = ข้าวนาปรัง, off-season) into a tidy CSV.
 
-Raw inputs live in /Users/ritterj1/data/mekong/observed/raw/thailand/ (downloaded unmodified,
-mostly via web.archive.org copies of oae.go.th). See
-/Users/ritterj1/PythonProjects/mekong-irrigation-potential/inputs/observed/sources_thailand.md
+Raw inputs live in <data_root>/observed/raw/thailand/ (downloaded unmodified,
+mostly via web.archive.org copies of oae.go.th; data_root from configs/study.yaml). See
+inputs/observed/sources_thailand.md
 
 Year convention (OAE definitions, yearbook 2567 p.4-9):
   * major rice "ปี Y" / "ปีเพาะปลูก Y/Y+1" = planted 1 May - 31 Oct of BE year Y  -> year = Y - 543
@@ -22,9 +22,14 @@ from pathlib import Path
 
 import pandas as pd
 import pdfplumber
+import yaml
 
-RAW = Path("/Users/ritterj1/data/mekong/observed/raw/thailand")
-OUT = Path("/Users/ritterj1/PythonProjects/mekong-irrigation-potential/inputs/observed/thailand_rice_province.csv")
+# Paths: repo root from this file's location, data root from configs/study.yaml
+# (works with `python -I`, which does not put the script folder on sys.path)
+REPO = Path(__file__).resolve().parents[2]
+DATA_ROOT = Path(yaml.safe_load((REPO / "configs" / "study.yaml").read_text())["data_root"]).expanduser()
+RAW = DATA_ROOT / "observed" / "raw" / "thailand"
+OUT = REPO / "inputs" / "observed" / "thailand_rice_province.csv"
 
 RAI_HA = 0.16
 KGRAI_THA = 0.00625

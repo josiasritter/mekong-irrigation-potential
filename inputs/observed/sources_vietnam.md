@@ -1,7 +1,7 @@
 # Viet Nam – observed rice statistics by province and season: sources
 
-Download date: 2026-11-20. Raw files in `/Users/ritterj1/data/mekong/observed/raw/vietnam/`,
-scripts `download_vn_pxweb.py`, `build_vietnam.py` in `/Users/ritterj1/data/mekong/observed/scripts/`.
+Download date: 2026-11-20. Raw files in `<data_root>/observed/raw/vietnam/`,
+scripts `download_vn_pxweb.py`, `build_vietnam.py` in `analysis/observed_data/`.
 Output: `vietnam_rice_province.csv` (same schema as Laos, plus `province_std`,
 `source_year_label`, `notes`).
 

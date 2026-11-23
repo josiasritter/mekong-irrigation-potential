@@ -35,7 +35,7 @@ Rules for you (Copilot):
 
 | Item | Value |
 | --- | --- |
-| Domain polygon | `/Users/ritterj1/PythonProjects/aquacropgrid-preproc/inputdata/mekong/basin_outline/mekong_jrc_outline.geojson` (EPSG:4326) |
+| Domain polygon | `inputs/mekong_jrc_outline.geojson` (EPSG:4326; copy of `aquacropgrid-preproc/inputdata/mekong/basin_outline/mekong_jrc_outline.geojson`) |
 | Grid resolution | 0.1° |
 | Crop | Paddy rice. Season 1 = wet season; season 2 = dry season |
 | Crop area mask | SPAM 2020 physical area, rainfed rice. Same mask for all periods and scenarios (today's rainfed land held constant). Simulate only cells with rainfed rice area > 100 ha (make the threshold a config value). |
@@ -245,11 +245,11 @@ colour scales across periods):
 4. "Most promising areas" map (gain vs water cost classes) and top-10
    province table.
 
-Always overlay the river lines in dark blue on top of maps. They are saved here: file:///Users/ritterj1/GIS_data/basins/mekong/mekong_coarse.shp 
+Always overlay the river lines in dark blue on top of maps. They are saved here: `inputs/mekong_rivers_coarse.geojson` (copy of `GIS_data/basins/mekong/mekong_coarse.shp`)
 
 Use colour scales that are colour-blind friendly.
 
-For style (fonts, legends, annotations, labels), refer to the figures in /Users/ritterj1/Drafts/2025_AquaCropGrid/highplains_figs. These figures are for a second demonstration case in the paper and the style should be consistent across cases. The same colour scale should be used only when showing the same variable.
+For style (fonts, legends, annotations, labels), refer to the figures in `Drafts/2025_AquaCropGrid/highplains_figs` (outside the repo). These figures are for a second demonstration case in the paper and the style should be consistent across cases. The same colour scale should be used only when showing the same variable.
 
 Save figures as PDF and PNG under `figures/`, tables as CSV under `tables/`.
 

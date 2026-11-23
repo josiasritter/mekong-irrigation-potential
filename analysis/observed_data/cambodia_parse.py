@@ -9,7 +9,7 @@ The PDFs have a text layer (Khmer labels are mis-encoded, numbers are fine). pdf
 splits some numbers into two words that touch each other (e.g. "1" + "4,903"); touching
 numeric fragments are re-joined (gap < 1 pt) and cells are assigned to columns by x position.
 
-Run:  python -I cambodia_parse.py   (paths are absolute, see RAW / OUT below)
+Run:  python -I cambodia_parse.py   (paths from the repo root and data_root, see RAW / OUT below)
 """
 import re
 import statistics
@@ -18,10 +18,15 @@ from pathlib import Path
 
 import pandas as pd
 import pdfplumber
+import yaml
 
-RAW = Path("/Users/ritterj1/data/mekong/observed/raw/cambodia")
-OUT = Path("/Users/ritterj1/PythonProjects/mekong-irrigation-potential/inputs/observed/cambodia_rice_province.csv")
-CHECKS = Path("/Users/ritterj1/data/mekong/observed/scripts/cambodia_parse_checks.txt")
+# Paths: repo root from this file's location, data root from configs/study.yaml
+# (works with `python -I`, which does not put the script folder on sys.path)
+REPO = Path(__file__).resolve().parents[2]
+DATA_ROOT = Path(yaml.safe_load((REPO / "configs" / "study.yaml").read_text())["data_root"]).expanduser()
+RAW = DATA_ROOT / "observed" / "raw" / "cambodia"
+OUT = REPO / "inputs" / "observed" / "cambodia_rice_province.csv"
+CHECKS = DATA_ROOT / "observed" / "scripts" / "cambodia_parse_checks.txt"
 
 # Standard MAFF / NIS province order (code -> English name as spelled in the NIS
 # Statistical Yearbook 2021, tables 9.5-9.8, whose source is MAFF).

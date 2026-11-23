@@ -13,10 +13,10 @@
   are licensed CC BY 4.0 unless stated otherwise). Suggested citation: "FAO. 2025. FAOSTAT:
   Production: Crops and livestock products. https://www.fao.org/faostat/en/#data/QCL.
   Accessed 2026-11-20. Licence: CC BY 4.0."
-- **Raw files** (`/Users/ritterj1/data/mekong/observed/raw/faostat/`):
+- **Raw files** (`<data_root>/observed/raw/faostat/`):
   `Production_Crops_Livestock_E_All_Data_(Normalized).zip` (unmodified), `datasets_E.json`,
   `headers_all_data.txt` (HTTP headers).
-- **Script**: `/Users/ritterj1/data/mekong/observed/scripts/parse_faostat.py`
+- **Script**: `analysis/observed_data/parse_faostat.py`
 - **Output**: `faostat_rice_national.csv` – columns country, iso3, year, area_harvested_ha,
   production_t, yield_t_ha, flags.
 

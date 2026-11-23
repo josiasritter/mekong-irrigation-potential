@@ -1,6 +1,6 @@
 """Build tidy Lao PDR province x crop-year x season rice table.
 
-Inputs (all under RAW = /Users/ritterj1/data/mekong/observed/raw/laos):
+Inputs (all under RAW = <data_root>/observed/raw/laos; data_root from configs/study.yaml):
   LaoSIS_DT_YEARBOOK_M001_en.csv  lowland rainfed (wet) 2009-2025 (no 2020)
   LaoSIS_DT_YEARBOOK_M002_en.csv  dry season           2009-2025 (no 2020)
   LaoSIS_DT_YEARBOOK_M003_en.csv  upland               2009-2019
@@ -17,11 +17,18 @@ Priority per (province, crop year, season): LaoSIS > latest LSB yearbook edition
 1975-2005 compendium. All vintages are written to laos_rice_province_all_vintages.csv.
 """
 import csv, re, sys, os
-import pandas as pd
+from pathlib import Path
 
-RAW = "/Users/ritterj1/data/mekong/observed/raw/laos"
-INT = "/Users/ritterj1/data/mekong/observed/interim"
-OUT = sys.argv[1] if len(sys.argv) > 1 else "/Users/ritterj1/PythonProjects/mekong-irrigation-potential/inputs/observed"
+import pandas as pd
+import yaml
+
+# Paths: repo root from this file's location, data root from configs/study.yaml
+# (works with `python -I`, which does not put the script folder on sys.path)
+REPO = Path(__file__).resolve().parents[2]
+DATA_ROOT = Path(yaml.safe_load((REPO / "configs" / "study.yaml").read_text())["data_root"]).expanduser()
+RAW = str(DATA_ROOT / "observed" / "raw" / "laos")
+INT = str(DATA_ROOT / "observed" / "interim")
+OUT = sys.argv[1] if len(sys.argv) > 1 else str(REPO / "inputs" / "observed")
 
 STD = {"vientiane capital": "Vientiane Capital", "vientiane mun": "Vientiane Capital",
        "phongsaly": "Phongsaly", "luangnamtha": "Luang Namtha", "oudomxay": "Oudomxay", "bokeo": "Bokeo",
