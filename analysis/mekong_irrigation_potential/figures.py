@@ -17,6 +17,9 @@ Items:
 5. matrix     Yields (4 x 6 maps) and irrigation / gain per water (4 x 6 maps) for all
               climate inputs and scenarios, A4 size.
               figures/matrix_yield.{png,pdf}, figures/matrix_irrigation.{png,pdf}
+6. relative   Relative production increase through irrigation per country and scenario
+              (% of rainfed wet-season production, within each climate run), with the
+              validation-based sensitivity of the dry-crop term. tables/relative_increase_country.csv
 
 Style follows the High Plains case figures (Drafts/2025_AquaCropGrid/highplains_figs):
 matplotlib default font, bold column titles (periods) and row titles (scenarios),
@@ -427,6 +430,58 @@ def table_top10(study):
     write_csv(out, TABLES / "table_top10_provinces.csv")
 
 
+def table_relative_increase(study):
+    """Paper table: relative increase of production on today's rainfed rice land through
+    irrigation, within each climate run (country and basin).
+
+    Per member (GCM): wet-season gain and added dry-season crop as % of the rainfed wet-season
+    production of the same run (P_G_ws / P_RF_WS, P_Y_ds / P_RF_WS); then median and range over
+    the 4 GCMs. The ratio removes most of the model's multiplicative yield bias and of the CO2 and
+    GCM effects that act on both setups alike.
+
+    Sensitivity ("stats"): the dry-crop term scaled by factor_wet / factor_dry, the pooled
+    model / observed yield factors of tables/validation_factors.csv, i.e. as if farm-level
+    dry-season yields related to wet-season yields as in today's statistics. That ratio comes
+    from land that is already irrigated, so it is an upper bracket.
+    """
+    m = pd.read_csv(out_root(study) / "regional_indicators_members.csv")
+    m = m[m["level"].isin(["basin", "country"]) & m["variable"].isin(["P_RF_WS", "P_G_ws", "P_Y_ds"])]
+    m[["gcm", "ssp", "period"]] = m[["gcm", "ssp", "period"]].fillna("")
+    wide = m.pivot_table(index=["region", "statistic", "gcm", "ssp", "period"], columns="variable",
+                         values="value").reset_index()
+    wide["wet"] = 100 * wide["P_G_ws"] / wide["P_RF_WS"]
+    wide["dry"] = 100 * wide["P_Y_ds"] / wide["P_RF_WS"]
+    f = pd.read_csv(TABLES / "validation_factors.csv").pivot(index="country", columns="season",
+                                                               values="factor_pooled")
+    scale = f["wet"] / f["dry"]
+    labels = periods(study)
+    cases = [("Historical", "AgERA5", labels["agera5"], "agera5", "", ""),
+             ("Historical", "NEX historical", labels["nex_historical"], "nex_historical", "", "")]
+    cases += [(labels[p], SSP_LABEL[s], labels[p], "nex_future", s, p) for p in PERIODS for s in SSPS]
+    rows = []
+    for region in study["figures"]["bar_regions"]:
+        k = scale.get(region, np.nan)
+        hist = wide[(wide["region"] == region) & (wide["statistic"] == "nex_historical")].set_index("gcm")
+        for period, climate, years, stat, ssp, p in cases:
+            d = wide[(wide["region"] == region) & (wide["statistic"] == stat) & (wide["ssp"] == ssp)
+                     & (wide["period"] == p)].set_index("gcm")
+            tot = d["wet"] + d["dry"]
+            tot_s = d["wet"] + d["dry"] * k
+            row = dict(region=region, period=period, climate=climate, years=years, members=len(d),
+                       wet_gain_pct=d["wet"].median(), dry_crop_pct=d["dry"].median(),
+                       total_pct=tot.median(), total_pct_min=tot.min(), total_pct_max=tot.max(),
+                       dry_scale_stats=k, total_pct_stats=tot_s.median())
+            if stat == "nex_future":
+                change = tot - (hist["wet"] + hist["dry"]).reindex(tot.index)
+                row.update(change_vs_nex_hist_pts=change.median(), change_min=change.min(),
+                           change_max=change.max(),
+                           change_agreement=int((np.sign(change) == np.sign(change.median())).sum()))
+            rows.append(row)
+    out = pd.DataFrame(rows)
+    write_csv(out.round(2), TABLES / "relative_increase_country.csv")
+    return out
+
+
 # ---------------------------------------------------------------------------
 # 5. Matrices: all climate inputs and scenarios
 # ---------------------------------------------------------------------------
@@ -561,7 +616,8 @@ def figure_matrix(study):
 # ---------------------------------------------------------------------------
 
 ITEMS = {"maps": [figure_maps], "change": [figure_change], "bars": [figure_bars],
-         "promising": [figure_promising, table_top10], "matrix": [figure_matrix]}
+         "promising": [figure_promising, table_top10], "matrix": [figure_matrix],
+         "relative": [table_relative_increase]}
 
 
 def main(argv=None):

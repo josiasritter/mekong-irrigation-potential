@@ -20,6 +20,7 @@ All results are uncalibrated water-limited potentials (dry matter, t/ha). See do
 | plan 4 | `tables/table_top10_provinces.csv` | Top 10 provinces by production gain (AgERA5), with the far-future change of the gain |
 | added | `figures/matrix_yield.{png,pdf}` | 4 × 6 maps: wet rainfed, wet irrigated, dry irrigated and combined irrigated yield, for AgERA5, NEX historical and the four futures (A4) |
 | added | `figures/matrix_irrigation.{png,pdf}` | 4 × 6 maps: net irrigation and yield gain per irrigation water, wet and dry season, same rows (A4) |
+| added | `tables/relative_increase_country.csv` | Relative production increase through irrigation per country and scenario (% of rainfed wet-season production within each run; GCM range; statistics bracket of the dry-crop term) |
 | validation | `tables/validation_factors.csv` | Model / observed yield factor per country and season (docs/validation.md) |
 
 ## What each figure compares
