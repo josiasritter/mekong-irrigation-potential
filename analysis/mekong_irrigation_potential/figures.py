@@ -6,9 +6,9 @@
 Items:
 1. maps       AgERA5 historical maps: Y(RF_WS), G_ws, Y_ds, G_tot, I_tot, WP_exp.
               figures/map_historical.{png,pdf}
-2. change     4-GCM median change (NEX future - NEX historical of the same GCM) of G_tot
-              and I_tot, near/far x SSP2-4.5/SSP5-8.5, stippled where fewer than 3 of 4
-              GCMs agree on the sign. figures/map_change_G_tot.{png,pdf}, map_change_I_tot.{png,pdf}
+2. change     4-GCM median change (NEX future - NEX historical of the same GCM), one 2 x 4
+              figure: rows G_tot and I_tot, columns near/far x SSP2-4.5/SSP5-8.5, stippled
+              where fewer than 3 of 4 GCMs agree on the sign. figures/map_change.{png,pdf}
 3. bars       Production gain per country, split into G_ws and Y_ds: AgERA5, NEX historical
               and the futures, with the 4-GCM range. figures/bars_production_gain.{png,pdf}
 4. promising  "Most promising areas" classes (top quarter of each scenario), historical and
@@ -87,10 +87,6 @@ CHANGE_SCALES = {
                    np.arange(-3, 3.01, 0.5), "both", list(range(-3, 4))),
     "I_tot": scale("Change in net irrigation, $\\Delta I_{tot}$ (mm per year)", "RdBu_r",
                    np.arange(-60, 60.1, 10), "both", list(range(-60, 61, 20))),
-}
-CHANGE_NOTE = {
-    "G_tot": "$G_{tot} = Y_{IR,ws} - Y_{RF,ws} + Y_{ds}$ (gain from irrigating the wet season and adding a dry season).",
-    "I_tot": "$I_{tot}$ = net irrigation of the irrigated wet- and dry-season runs.",
 }
 WET_WP_MIN_IRRIGATION = 10     # mm: wet-season gain per water shown only where I_ws >= this
 
@@ -241,41 +237,62 @@ def figure_maps(study):
 # ---------------------------------------------------------------------------
 
 def figure_change(study):
+    """2 x 4 matrix: rows Delta G_tot and Delta I_tot, columns period x SSP (as in the matrix figures)."""
     edir = ensemble_dir(study)
     median = xr.open_dataset(edir / "delta_median.nc")
     agree = xr.open_dataset(edir / "delta_agreement.nc")
     base = Base(study, np.isfinite(median["G_tot"].isel(ssp=0, period=0)))
     labels = periods(study)
     min_agree = study["figures"]["min_agreement"]
-    w, gap, left, top, bottom = 2.9, 0.15, 0.95, 0.4, 1.55
+    row_titles = {"G_tot": "Total gain", "I_tot": "Net irrigation"}
+    cb_labels = {"G_tot": "$\\Delta G_{tot}$ (t/ha per year)", "I_tot": "$\\Delta I_{tot}$ (mm per year)"}
+    cb_ticks = {"G_tot": [-3, -2, -1, 0, 1, 2, 3], "I_tot": [-60, -40, -20, 0, 20, 40, 60]}
+    w, gap, group_gap, left, top = 1.45, 0.06, 0.2, 0.95, 0.62
     h = w * base.shape
-    W, H = left + 2 * w + gap + 0.15, top + 2 * h + 0.35 + bottom
-    for v, sc in CHANGE_SCALES.items():
-        cmap, norm = stepped(sc)
-        fig = plt.figure(figsize=(W, H))
-        add = inches(fig, W, H)
-        for i, ssp in enumerate(SSPS):
-            for j, p in enumerate(PERIODS):
-                ax = add(left + j * (w + gap), H - top - (i + 1) * h - i * 0.35, w, h)
-                d = median[v].sel(ssp=ssp, period=p)
-                m = field(ax, d, cmap, norm)
-                weak = (agree[v].sel(ssp=ssp, period=p) < min_agree) & np.isfinite(d)
-                if weak.any():
-                    ax.contourf(weak.x, weak.y, weak.astype(float), levels=[0.5, 1.5],
-                                colors="none", hatches=["...."], zorder=2)
-                base.draw(ax, left=j == 0, bottom=i == 1)
-                if i == 0:
-                    ax.set_title(labels[p])
-                if j == 0:
-                    ax.text(-0.3, 0.5, SSP_LABEL[ssp], transform=ax.transAxes, rotation=90,
-                            ha="center", va="center", fontsize=12, fontweight="bold")
-        colorbar(fig, m, add(left + 0.1 * W, bottom - 0.45, W - left - 0.2 * W, 0.14), sc)
-        fig.text(left / W, 0.05 / H,
-                 f"Change = NEX-GDDP-CMIP6 future − NEX historical ({labels['nex_historical']}) of the same GCM;"
-                 f" median of 4 GCMs.\n{CHANGE_NOTE[v]}\n"
-                 f"Dots: fewer than {min_agree} of 4 GCMs agree on the sign of the change.",
-                 ha="left", va="bottom", fontsize=8.5, color=NOTE, linespacing=1.4)
-        save(fig, f"map_change_{v}")
+    cb_block = (0.8, 0.95)                # colorbar + its label under each row (+ x tick labels, bottom row)
+    note = (f"Change = NEX-GDDP-CMIP6 future − NEX historical ({labels['nex_historical']}) of the same GCM;"
+            " median of 4 GCMs.\n"
+            "$G_{tot} = Y_{IR,ws} - Y_{RF,ws} + Y_{ds}$; $I_{tot}$ = net irrigation of the irrigated wet- and"
+            " dry-season runs.\n"
+            f"Dots: fewer than {min_agree} of 4 GCMs agree on the sign of the change.")
+    note_h = 0.55
+    W = left + 4 * w + 3 * gap + (group_gap - gap) + 0.1
+    H = top + 2 * h + sum(cb_block) + note_h
+    fig = plt.figure(figsize=(W, H))
+    add = inches(fig, W, H)
+    cols = [(p, ssp) for p in PERIODS for ssp in SSPS]
+    x0 = {c: left + c * (w + gap) + (group_gap - gap) * (c >= 2) for c in range(4)}
+    for r, v in enumerate(CHANGE_SCALES):
+        y_map = H - top - h - r * (h + cb_block[0])
+        cmap, norm = stepped(CHANGE_SCALES[v])
+        for c, (p, ssp) in enumerate(cols):
+            ax = add(x0[c], y_map, w, h)
+            d = median[v].sel(ssp=ssp, period=p)
+            m = field(ax, d, cmap, norm)
+            weak = (agree[v].sel(ssp=ssp, period=p) < min_agree) & np.isfinite(d)
+            if weak.any():
+                ax.contourf(weak.x, weak.y, weak.astype(float), levels=[0.5, 1.5],
+                            colors="none", hatches=["...."], zorder=2)
+            base.draw(ax, left=c == 0, bottom=r == 1, lw=0.8)
+            xt = [102, 106]       # the default 4-degree ticks collide between neighbouring panels
+            ax.set_xticks(xt, [f"{t}°E" for t in xt] if r == 1 else [])
+            ax.tick_params(labelsize=7.5)
+        fig.text((left - 0.62) / W, (y_map + h / 2) / H, row_titles[v], rotation=90, ha="center",
+                 va="center", fontsize=11, fontweight="bold")
+        span = x0[3] + w - x0[0]
+        cax = add(x0[0] + 0.25 * span, y_map - cb_block[r] + 0.45, 0.5 * span, 0.1)
+        colorbar(fig, m, cax, CHANGE_SCALES[v], cb_labels[v], fontsize=9, ticks=cb_ticks[v])
+    for g, p in enumerate(PERIODS):
+        c0, c1 = 2 * g, 2 * g + 1
+        xc = (x0[c0] + x0[c1] + w) / 2
+        fig.text(xc / W, (H - 0.08) / H, labels[p], ha="center", va="top", fontsize=11, fontweight="bold")
+        fig.add_artist(mpl.lines.Line2D([(x0[c0] + 0.05) / W, (x0[c1] + w - 0.05) / W],
+                                        [(H - 0.33) / H] * 2, color="black", lw=0.8))
+        for c in (c0, c1):
+            fig.text((x0[c] + w / 2) / W, (H - 0.38) / H, SSP_LABEL[cols[c][1]], ha="center", va="top",
+                     fontsize=9.5)
+    fig.text(x0[0] / W, 0.02 / H, note, ha="left", va="bottom", fontsize=7.5, color=NOTE, linespacing=1.4)
+    save(fig, "map_change")
 
 
 # ---------------------------------------------------------------------------

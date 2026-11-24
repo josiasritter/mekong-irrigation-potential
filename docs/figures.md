@@ -14,7 +14,7 @@ All results are uncalibrated water-limited potentials (dry matter, t/ha). See do
 | Item | File | Content |
 | --- | --- | --- |
 | plan 1 | `figures/map_historical.{png,pdf}` | AgERA5 1996–2025: Y(RF_WS), G_ws, Y_ds, G_tot, I_tot, WP_exp (means over the crop years) |
-| plan 2 | `figures/map_change_G_tot.{png,pdf}`, `map_change_I_tot.{png,pdf}` | 4-GCM median change, 2031–2060 and 2071–2100 × SSP2-4.5 / SSP5-8.5 |
+| plan 2 | `figures/map_change.{png,pdf}` | 4-GCM median change; rows G_tot and I_tot, columns 2031–2060 and 2071–2100 × SSP2-4.5 / SSP5-8.5 (7 × 7.1 in) |
 | plan 3 | `figures/bars_production_gain.{png,pdf}`, `tables/bars_production_gain.csv` | Production gain (Mt per year), basin and four countries, split into the dry-season crop (Y_ds) and the wet-season gain (G_ws) |
 | plan 4 | `figures/map_promising.{png,pdf}` | Gain / water-cost classes, historical and the four futures |
 | plan 4 | `tables/table_top10_provinces.csv` | Top 10 provinces by production gain (AgERA5), with the far-future change of the gain |

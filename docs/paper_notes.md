@@ -153,7 +153,7 @@ All numbers: paper_numbers.md, section in brackets.
 - **Dataset sensitivity:** AgERA5 against NEX historical differs by up to 8 points (Cambodia 113 vs 105 %). Treat changes below about 5 points as noise.
 - **Caveat:** "+100 %" assumes a full second crop on all rainfed land, with water unlimited. Suitability (flood-recession areas around the Tonle Sap, soils), labour and markets are not considered.
 
-**R3. Future climate (§3, §4; figures map_change_*, bars, matrices).**
+**R3. Future climate (§3, §4; figures map_change, bars, matrices).**
 - **Absolute gain rises in all scenarios.**
   - `G_tot` gains +1.3 to +1.5 t/ha per year by 2031–2060 and +1.5 to +1.75 t/ha by 2071–2100 (basin; all 4 GCMs agree).
   - The rise is driven mainly by CO₂ fertilisation, which raises rainfed and irrigated yields alike. Keep the explanation qualitative: no fixed-CO₂ runs (decision 2026-11-20).
@@ -178,7 +178,7 @@ All in `figures/` and `tables/`. Style matches the High Plains case; captions in
 | Item | File | Draft caption |
 | --- | --- | --- |
 | Fig. | `map_historical` | Rainfed wet-season yield, wet-season gain from irrigation, irrigated dry-season yield, total gain, net irrigation and yield gain per irrigation water on today's rainfed rice land, AgERA5 1996–2025 (means over crop years; dry matter). |
-| Fig. | `map_change_G_tot`, `map_change_I_tot` | Change in total gain / net irrigation, 4-GCM median of NEX future − NEX historical (1985–2014) of the same GCM; dots: fewer than 3 of 4 GCMs agree on the sign. |
+| Fig. | `map_change` | Change in total gain (top row) and net irrigation (bottom row); columns 2031–2060 and 2071–2100 × SSP2-4.5 / SSP5-8.5; 4-GCM median of NEX future − NEX historical (1985–2014) of the same GCM; dots: fewer than 3 of 4 GCMs agree on the sign. |
 | Fig. | `bars_production_gain` | Production gain per country, dry-season crop and wet-season gain, in Mt per year. Keep the tonnes and frame them in text and caption as water-limited potentials (2–4 times farm level, §6); quote the relative-increase table for the actual size of the increase. |
 | Fig. | `map_promising` | Classes of high gain and high gain per irrigation water (top quarter of each panel's rainfed rice area), NEX and AgERA5 historical and four futures. |
 | Fig. (SI?) | `matrix_yield`, `matrix_irrigation` | All setups and climate inputs; the basin mean in each panel. |
